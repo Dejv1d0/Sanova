@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="Sanova.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Sanova.Pages"
+    Title="Sanova">
+
+    <TabBar>
+        
+        <Tab Title="Sanova" Icon="dom">
+            <ShellContent ContentTemplate="{DataTemplate local:MainPage}"/>
+        </Tab>
+
+        <Tab Title="Szukaj" Icon="lupa">
+            <ShellContent ContentTemplate="{DataTemplate local:SearchPage}"/>
+        </Tab>
+        
+        <Tab Title="Biblioteka" Icon="bibliotek">
+            <ShellContent ContentTemplate="{DataTemplate local:LibraryPage}"/>
+        </Tab>
+
+    </TabBar>
+
+</Shell>
